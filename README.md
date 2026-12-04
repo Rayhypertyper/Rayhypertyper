@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ray Xu 👋
 
-<!--
-**Rayhypertyper/Rayhypertyper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I code sometimes. Mostly Python and TypeScript, from computer vision to web apps. Based in Ottawa, Ontario.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Invisiboard](https://github.com/Rayhypertyper/Invisiboard)**: Real-time computer vision that predicts key presses from hand movements, using MediaPipe and temporal neural networks.
+- **[Scout](https://github.com/Rayhypertyper/Scout)**: Live internship board with 45,000+ listings. Matches roles to your preferences, tracks applications and streamlines the search.
+- **[Rally](https://github.com/Rayhypertyper/Rally)**: Real-time 1v1 browser tennis for two devices on the same Wi-Fi.
+- **[Ingredia](https://github.com/Rayhypertyper/Ingredia)**: Scans junk food and flags harmful ingredients and their health effects.
+- **[Music Recommender](https://github.com/Rayhypertyper/Music-Recommender)**: Recommends similar songs using TF-IDF and cosine similarity.
+
+## Tools
+
+Python, TypeScript, MediaPipe
