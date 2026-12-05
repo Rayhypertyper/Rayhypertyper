@@ -4,7 +4,7 @@ CS @ University of Waterloo · Looking for Summer 2027 SWE internships
 
 I build data pipelines and real-time computer vision tools. Previously shipped production web apps at Nokia; at TiriVelo I built an iOS prototype that streams live GPS to a web dashboard.
 
-- **[Scout](https://github.com/Rayhypertyper/Scout)**: internship search engine with 45,000+ listings
+- **[Scout](https://github.com/Rayhypertyper/Scout)**: internship search engine with 5,000+ internship roles
 - **[Invisiboard](https://github.com/Rayhypertyper/Invisiboard)**: type on a blank desk using webcam hand tracking, 95%+ press precision and recall ([demo](https://rayxu.dev/keyboard/))
 - **[AirCAD](https://github.com/changkevin51/AirCad)**: draw in the air, get editable 3D CAD. Hack the North 2026 semifinalist ([demo](https://rayxu.dev/aircad/))
 
