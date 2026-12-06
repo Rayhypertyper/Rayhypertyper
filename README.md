@@ -1,6 +1,5 @@
 # Ray Xu
 
-CS @ University of Waterloo
 
 About Me
 - 🎓 Studying Computer Science at UWaterloo
