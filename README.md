@@ -2,11 +2,11 @@
 
 
 About Me
-- 🎓 Studying Computer Science at UWaterloo
-- 💻 Software Engineer @ TiriVelo
-- 🔭 Previously @ Nokia
-- 🏆 Hack the North 2026 Semifinalist
-- 🚀 Seeking Summer 2027 SWE internships
+- Studying Computer Science at UWaterloo
+- Software Engineer @ TiriVelo
+- Previously @ Nokia
+- Hack the North 2026 Semifinalist
+- Seeking Summer 2027 SWE internships
 
 From backends to computer vision to machine learning, I build it all!
 - **[Scout](https://github.com/Rayhypertyper/Scout)**: internship search engine with 5,000+ internship roles
