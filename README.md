@@ -15,14 +15,7 @@ From backends to computer vision to machine learning, I build it all!
 
 Also: [Rally](https://github.com/Rayhypertyper/Rally) · [HumanBench](https://github.com/Rayhypertyper/GPTMe) · [Parrot](https://github.com/Rayhypertyper/Parrot)
 
-<a href="https://rayxu.dev">
-  <img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/rayxurx">
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-</a>
-<a href="mailto:rayxurx8@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" alt="Contact" />
-</a>
+<a href="https://rayxu.dev"><img src="https://skill-icons-v2.vercel.app/api/icons?i=portfolio" height="48" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/YOUR_USERNAME"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"/></a>
 
 <!-- Recommended GitHub pin order: Scout, Invisiboard, changkevin51/AirCad, Rally, GPTMe (HumanBench), Parrot. -->
